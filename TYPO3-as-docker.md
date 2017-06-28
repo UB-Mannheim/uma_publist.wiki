@@ -14,4 +14,6 @@ $ docker run -d --name typo3-web \
     -p 80:80 \
   martinhelmich/typo3:7
 ```
-Open `http://localhost` resp. docker-machine ip on windows in your browser and finish installation where you have to choose `typo3-db` as host.
+Open `http://localhost` resp. docker-machine ip on windows in your browser and finish installation where you have to choose `typo3-db` as host and the user name and password previously configured in the database, i.e.
+
+![typo3-dbconnection](https://user-images.githubusercontent.com/5199995/27635106-1c4c748c-5c06-11e7-9105-0e52cb378277.jpg)
