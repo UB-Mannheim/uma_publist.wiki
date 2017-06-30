@@ -1,4 +1,4 @@
-This is information for people who want to help improving _publist4ubma_.
+This is information for people who want to help improving _publist4ubma2_.
 
 ## Open Tasks
 
