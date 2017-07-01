@@ -37,3 +37,10 @@ Useful code snippets:
 
     # Add a debug message.
     $this->debugger->add('My debug message');
+
+### Oops, an error occurred! Code: ...
+
+If you get this error message when trying to load a web page,
+you can add this line to your TYPO3 template to see the complete error stack:
+
+    config.contentObjectExceptionHandler = 0
