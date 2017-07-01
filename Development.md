@@ -8,12 +8,27 @@ This is information for people who want to help improving _publist4ubma2_.
 
 ## Debugging
 
+### Installation
+
+Instead of using a ZIP file, it is also possible to install the code from GitHub.
+Go to your TYPO3 installation directory and use these commands:
+
+    cd typo3conf/ext
+    # Of course you can also clone your own fork instead of UB-Mannheim.
+    git clone https://github.com/UB-Mannheim/publist4ubma2.git
+
+Then enable the _publist4ubma2_ extension in the TYPO3 extension manager.
+
+### Disabling the TYPO3 Cache
+
 Disabling the TYPO3 cache helps during code development and debugging because otherwise the cache has to be flushed often after code changes. This TypoScript code disables the cache when it is added to your root template:
 
     config {
         no_cache = 1
         # ...
     }
+
+### Debug Code
 
 Useful code snippets:
 
