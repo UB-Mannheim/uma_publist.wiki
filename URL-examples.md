@@ -22,3 +22,7 @@ Base URL: https://ub-madoc.bib.uni-mannheim.de/
 ## LMU München
 
 [Query URL](https://epub.ub.uni-muenchen.de/cgi/export/39768/XML/epub-eprint-39768.xml)
+
+## CalTech
+
+http://authors.library.caltech.edu/
