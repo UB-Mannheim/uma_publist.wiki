@@ -26,3 +26,7 @@ Base URL: https://ub-madoc.bib.uni-mannheim.de/
 ## CalTech
 
 http://authors.library.caltech.edu/
+
+## HeiDOK (Heidelberg)
+
+http://archiv.ub.uni-heidelberg.de/volltextserver/
