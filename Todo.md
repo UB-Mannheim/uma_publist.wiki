@@ -17,10 +17,10 @@
         - but the possible custom types should be not hard coded, but configurable in TypoScript or Backend-ExtConfig
 
 * other "ubma_" Attributes (ubma_url_extern, ubma_book_editor, ubma_edition, ubma_tags)
-     1. Remove all of them ?
-        - make them configurable somehow??? - will be very hard
-        - I see no chance, that they can stay in the query formular at the beginning (will be not search able)
-        - ubma_tags is needed for the dws custom types
+     - Remove all of them and ...
+     - make them configurable somehow??? - will be very hard
+     - I see no chance, that they can stay in the query formular at the beginning (will be not search able)
+     - ubma_tags is needed for the dws custom types
 
 
 * Query URL:
