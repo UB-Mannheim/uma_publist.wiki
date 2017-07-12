@@ -21,6 +21,7 @@
      - make them configurable somehow??? - will be very hard
      - I see no chance, that they can stay in the query formular at the beginning (will be not search able)
      - ubma_tags is needed for the dws custom types
+
 If we transform publist4ubma2 into a publist4eprints I neither would like to see any ubma stuff hard coded in the source nor any hard coded special stuff from other libraries! That would be my requirements.
 
 * Query URL:
