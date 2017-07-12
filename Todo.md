@@ -16,6 +16,13 @@
         - I think, the current implementation is ok so far
         - but the possible custom types should be not hard coded, but configurable in TypoScript or Backend-ExtConfig
 
+* other "ubma_" Attributes (ubma_url_extern, ubma_book_editor, ubma_edition, ubma_tags)
+     1. Remove all of them ?
+        - make them configurable somehow??? - will be very hard
+        - I see no chance, that they can stay in the query formular at the beginning (will be not search able)
+        - ubma_tags is needed for the dws custom types
+
+
 * Query URL:
      - first we have to compare different query URls, from muench., regensburg, zuerich, ma, ...
      - make the prefix (http://madoc.bib....) configurable -> Backend-ExtConfig would be nice
