@@ -19,7 +19,8 @@
 * Query URL:
      - first we have to compare different query URls, from muench., regensburg, zuerich, ma, ...
      - make the prefix (http://madoc.bib....) configurable -> Backend-ExtConfig would be nice
-     - what about the divisions ??
+
+* what about the divisions ??
 
 ## Attributes:
                MADOC      MADATA   MUENCH   REG1i/REG2  ZUERICH
