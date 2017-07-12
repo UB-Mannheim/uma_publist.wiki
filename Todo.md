@@ -7,7 +7,7 @@
         - should we also support a longer path or arrays -> xpath-stuff?
         - even multiple configure cases would make sense maby (is there no <date>, check for a <datestamp> for example)
      3. How to deal with differnt Date formats (Y/Y-m-d/...)
-        -> I would suggest to creat some automatism, which parses always a "Y" out of the date string
+        -> I would suggest to creat some automatism, which parses always a "Y" out of the date string (like regex "1|2[0-9][0-9][0-9]"
            - is this sufficiant for all libraries?
 
 * PubType:
