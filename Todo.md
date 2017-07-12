@@ -1,4 +1,4 @@
-``
+`
            MADOC      MADATA   MUENCH   REG1i/REG2  ZUERICH
 ----------------------------------------------------------------
 Date       ubma_year  -        date     date        date
@@ -12,6 +12,4 @@ Format     -          -        -        -            TEXT
 ----------------------------------------------------------------
 Type       type       ?        type     ?            type
            String     -        String   -            String
-
-
-``
+`
