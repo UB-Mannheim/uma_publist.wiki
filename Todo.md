@@ -1,4 +1,6 @@
+## TODOs for supporting more sources:
 
+## Attributes:
                MADOC      MADATA   MUENCH   REG1i/REG2  ZUERICH
     ----------------------------------------------------------------
     Date       ubma_year  -        date     date        date
