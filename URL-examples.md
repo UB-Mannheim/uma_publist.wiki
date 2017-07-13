@@ -23,10 +23,12 @@ Base URL: https://ub-madoc.bib.uni-mannheim.de/
 
 [Query URL](https://epub.ub.uni-muenchen.de/cgi/export/39768/XML/epub-eprint-39768.xml)
 
-## CalTech
-
-http://authors.library.caltech.edu/
-
 ## HeiDOK (Heidelberg)
 
 http://archiv.ub.uni-heidelberg.de/volltextserver/
+
+## Others
+
+* Birbeck Universität of London: http://eprints.bbk.ac.uk/16684/
+* Alfred-Wegner Institut: http://epic.awi.de/44709/
+* CalTech: http://authors.library.caltech.edu/
