@@ -45,3 +45,7 @@ If you get this error message when trying to load a web page,
 you can add this line to your TYPO3 template to see the complete error stack:
 
     config.contentObjectExceptionHandler = 0
+
+### Database schema error / Unknown column
+
+This error indicates some problem with the database schema. If you add/remove a field in the database schema in your code then you need to adjust the new database schema in your deployment environment. The easiest is to deactivate the plugin and then activate it again. Thereby, a the database model will be compared with the specification of the extension and adjusted accordingly. Alternatively, you can use the install tool.
