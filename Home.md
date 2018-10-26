@@ -1,4 +1,4 @@
-Welcome to the publist4ubma2 wiki!
+Welcome to the uma_publist wiki!
 
 * [URL-examples](URL-examples)
 * [Todo](Todo)
