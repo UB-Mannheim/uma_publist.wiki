@@ -1,4 +1,4 @@
-This is information for people who want to help improving _publist4ubma2_.
+This is information for people who want to help improving _uma_publist_.
 
 ## Open Tasks
 
@@ -16,9 +16,9 @@ Go to your TYPO3 installation directory and use these commands:
 
     cd typo3conf/ext
     # Of course you can also clone your own fork instead of UB-Mannheim.
-    git clone https://github.com/UB-Mannheim/publist4ubma2.git
+    git clone https://github.com/UB-Mannheim/uma_publist.git
 
-Then enable the _publist4ubma2_ extension in the TYPO3 extension manager.
+Then enable the _uma_publist_ extension in the TYPO3 extension manager.
 
 ### Disabling the TYPO3 Cache
 
