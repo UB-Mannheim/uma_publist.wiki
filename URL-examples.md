@@ -2,9 +2,9 @@ Here we collect some example urls for testing or comparing different EPrints.
 
 ## MADOC
 
-Base URL: https://ub-madoc.bib.uni-mannheim.de/
+Base URL: https://madoc.bib.uni-mannheim.de/
 
-[Query URL](https://ub-madoc.bib.uni-mannheim.de/cgi/search/simple?output=XML&_action_export_redir=Exportieren&dataset=archive&screen=Search&order=-date/creators_name/title&cache=1313892&exp=0|1|-date/creators_name/title|archive|-|q:abstract_abstract/creators_name/title_title/ubma_date_year:ALL:IN:ocr|-|eprint_status:eprint_status:ANY:EQ:archive|metadata_visibility:metadata_visibility:ANY:EQ:show)
+[Query URL](https://madoc.bib.uni-mannheim.de/cgi/search/simple?output=XML&_action_export_redir=Exportieren&dataset=archive&screen=Search&order=-date/creators_name/title&cache=1313892&exp=0|1|-date/creators_name/title|archive|-|q:abstract_abstract/creators_name/title_title/ubma_date_year:ALL:IN:ocr|-|eprint_status:eprint_status:ANY:EQ:archive|metadata_visibility:metadata_visibility:ANY:EQ:show)
 
 ## MADATA
 
